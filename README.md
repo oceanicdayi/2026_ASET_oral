@@ -4,6 +4,8 @@
 
 線上瀏覽：<https://oceanicdayi.github.io/2026_ASET_oral/>
 
+說明稿（逐頁解說與六個問題的回覆）：<https://oceanicdayi.github.io/2026_ASET_oral/guide.html>
+
 ## 操作
 
 - 左右方向鍵、空白鍵或點擊畫面換頁；手機可左右滑動
